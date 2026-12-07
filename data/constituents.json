@@ -191,10 +191,6 @@
    "name": "Advanced Micro Devices"
   },
   {
-   "symbol": "AES",
-   "name": "AES Corporation"
-  },
-  {
    "symbol": "AFL",
    "name": "Aflac"
   },
@@ -409,10 +405,6 @@
   {
    "symbol": "BBY",
    "name": "Best Buy"
-  },
-  {
-   "symbol": "TECH",
-   "name": "Bio-Techne"
   },
   {
    "symbol": "BIIB",
@@ -1739,6 +1731,10 @@
    "name": "Robinhood Markets"
   },
   {
+   "symbol": "RKT",
+   "name": "Rocket Companies"
+  },
+  {
    "symbol": "ROK",
    "name": "Rockwell Automation"
   },
@@ -1793,6 +1789,10 @@
   {
    "symbol": "NOW",
    "name": "ServiceNow"
+  },
+  {
+   "symbol": "SN",
+   "name": "SharkNinja"
   },
   {
    "symbol": "SHW",
