@@ -1,834 +1,10 @@
 {
- "generated": "2026-12-17T12:14+01:00",
+ "generated": "2026-12-18T11:46+01:00",
  "markets": {
   "de": {
-   "asof": "2026-12-16",
-   "members": 40,
-   "priced": 40,
-   "periods": {
-    "d1": {
-     "label": "Vortag",
-     "from": "2026-12-15",
-     "to": "2026-12-16",
-     "gainers": [
-      {
-       "symbol": "IFX.DE",
-       "name": "Infineon Technologies",
-       "pct": 1.2,
-       "price": 45.19
-      },
-      {
-       "symbol": "ADS.DE",
-       "name": "Adidas",
-       "pct": 0.73,
-       "price": 159.45
-      },
-      {
-       "symbol": "HNR1.DE",
-       "name": "Hannover Re",
-       "pct": 0.28,
-       "price": 289.0
-      },
-      {
-       "symbol": "QIA.DE",
-       "name": "Qiagen",
-       "pct": 0.13,
-       "price": 45.35
-      },
-      {
-       "symbol": "ENR.DE",
-       "name": "Siemens Energy",
-       "pct": 0.05,
-       "price": 123.8
-      },
-      {
-       "symbol": "EOAN.DE",
-       "name": "E.ON",
-       "pct": 0.0,
-       "price": 18.8
-      },
-      {
-       "symbol": "ALV.DE",
-       "name": "Allianz",
-       "pct": -0.02,
-       "price": 450.1
-      },
-      {
-       "symbol": "DB1.DE",
-       "name": "Deutsche Börse",
-       "pct": -0.03,
-       "price": 312.0
-      },
-      {
-       "symbol": "ZAL.DE",
-       "name": "Zalando",
-       "pct": -0.08,
-       "price": 26.48
-      },
-      {
-       "symbol": "MUV2.DE",
-       "name": "Munich Re",
-       "pct": -0.14,
-       "price": 571.4
-      }
-     ],
-     "losers": [
-      {
-       "symbol": "RHM.DE",
-       "name": "Rheinmetall",
-       "pct": -5.21,
-       "price": 790.8
-      },
-      {
-       "symbol": "PAH3.DE",
-       "name": "Porsche SE",
-       "pct": -3.06,
-       "price": 23.09
-      },
-      {
-       "symbol": "VOW3.DE",
-       "name": "Volkswagen Group",
-       "pct": -3.03,
-       "price": 64.62
-      },
-      {
-       "symbol": "DTG.DE",
-       "name": "Daimler Truck",
-       "pct": -2.56,
-       "price": 43.4
-      },
-      {
-       "symbol": "SIE.DE",
-       "name": "Siemens",
-       "pct": -2.56,
-       "price": 245.55
-      },
-      {
-       "symbol": "BAYN.DE",
-       "name": "Bayer",
-       "pct": -2.51,
-       "price": 55.06
-      },
-      {
-       "symbol": "SAP.DE",
-       "name": "SAP",
-       "pct": -2.45,
-       "price": 179.08
-      },
-      {
-       "symbol": "MTX.DE",
-       "name": "MTU Aero Engines",
-       "pct": -2.44,
-       "price": 332.4
-      },
-      {
-       "symbol": "BEI.DE",
-       "name": "Beiersdorf",
-       "pct": -2.43,
-       "price": 78.84
-      },
-      {
-       "symbol": "BMW.DE",
-       "name": "BMW",
-       "pct": -2.4,
-       "price": 58.64
-      }
-     ],
-     "count": 40
-    },
-    "w1": {
-     "label": "1 Woche",
-     "from": "2026-12-09",
-     "to": "2026-12-16",
-     "gainers": [
-      {
-       "symbol": "BMW.DE",
-       "name": "BMW",
-       "pct": 3.02,
-       "price": 58.64
-      },
-      {
-       "symbol": "SY1.DE",
-       "name": "Symrise",
-       "pct": 1.01,
-       "price": 98.36
-      },
-      {
-       "symbol": "BAYN.DE",
-       "name": "Bayer",
-       "pct": 0.29,
-       "price": 55.06
-      },
-      {
-       "symbol": "RHM.DE",
-       "name": "Rheinmetall",
-       "pct": 0.15,
-       "price": 790.8
-      },
-      {
-       "symbol": "VOW3.DE",
-       "name": "Volkswagen Group",
-       "pct": 0.06,
-       "price": 64.62
-      },
-      {
-       "symbol": "QIA.DE",
-       "name": "Qiagen",
-       "pct": 0.03,
-       "price": 45.35
-      },
-      {
-       "symbol": "CBK.DE",
-       "name": "Commerzbank",
-       "pct": -0.03,
-       "price": 31.38
-      },
-      {
-       "symbol": "DTE.DE",
-       "name": "Deutsche Telekom",
-       "pct": -0.11,
-       "price": 26.93
-      },
-      {
-       "symbol": "MBG.DE",
-       "name": "Mercedes-Benz Group",
-       "pct": -0.54,
-       "price": 36.61
-      },
-      {
-       "symbol": "CON.DE",
-       "name": "Continental",
-       "pct": -0.55,
-       "price": 75.52
-      }
-     ],
-     "losers": [
-      {
-       "symbol": "HEI.DE",
-       "name": "Heidelberg Materials",
-       "pct": -11.8,
-       "price": 166.0
-      },
-      {
-       "symbol": "DHL.DE",
-       "name": "Deutsche Post",
-       "pct": -8.91,
-       "price": 55.42
-      },
-      {
-       "symbol": "DBK.DE",
-       "name": "Deutsche Bank",
-       "pct": -8.81,
-       "price": 28.1
-      },
-      {
-       "symbol": "SIE.DE",
-       "name": "Siemens",
-       "pct": -8.05,
-       "price": 245.55
-      },
-      {
-       "symbol": "ZAL.DE",
-       "name": "Zalando",
-       "pct": -7.57,
-       "price": 26.48
-      },
-      {
-       "symbol": "SAP.DE",
-       "name": "SAP",
-       "pct": -7.32,
-       "price": 179.08
-      },
-      {
-       "symbol": "BNR.DE",
-       "name": "Brenntag",
-       "pct": -6.76,
-       "price": 52.96
-      },
-      {
-       "symbol": "ADS.DE",
-       "name": "Adidas",
-       "pct": -6.23,
-       "price": 159.45
-      },
-      {
-       "symbol": "BAS.DE",
-       "name": "BASF",
-       "pct": -6.18,
-       "price": 48.92
-      },
-      {
-       "symbol": "DTG.DE",
-       "name": "Daimler Truck",
-       "pct": -5.67,
-       "price": 43.4
-      }
-     ],
-     "count": 40
-    },
-    "m1": {
-     "label": "1 Monat",
-     "from": "2026-11-16",
-     "to": "2026-12-16",
-     "gainers": [
-      {
-       "symbol": "VNA.DE",
-       "name": "Vonovia",
-       "pct": 7.11,
-       "price": 18.01
-      },
-      {
-       "symbol": "CON.DE",
-       "name": "Continental",
-       "pct": 4.05,
-       "price": 75.52
-      },
-      {
-       "symbol": "BMW.DE",
-       "name": "BMW",
-       "pct": 2.91,
-       "price": 58.64
-      },
-      {
-       "symbol": "RHM.DE",
-       "name": "Rheinmetall",
-       "pct": 2.74,
-       "price": 790.8
-      },
-      {
-       "symbol": "SY1.DE",
-       "name": "Symrise",
-       "pct": 2.44,
-       "price": 98.36
-      },
-      {
-       "symbol": "DTG.DE",
-       "name": "Daimler Truck",
-       "pct": 0.72,
-       "price": 43.4
-      },
-      {
-       "symbol": "MRK.DE",
-       "name": "Merck",
-       "pct": 0.2,
-       "price": 150.0
-      },
-      {
-       "symbol": "QIA.DE",
-       "name": "Qiagen",
-       "pct": 0.1,
-       "price": 45.35
-      },
-      {
-       "symbol": "DTE.DE",
-       "name": "Deutsche Telekom",
-       "pct": -0.26,
-       "price": 26.93
-      },
-      {
-       "symbol": "SHL.DE",
-       "name": "Siemens Healthineers",
-       "pct": -0.77,
-       "price": 43.66
-      }
-     ],
-     "losers": [
-      {
-       "symbol": "CBK.DE",
-       "name": "Commerzbank",
-       "pct": -20.88,
-       "price": 31.38
-      },
-      {
-       "symbol": "SAP.DE",
-       "name": "SAP",
-       "pct": -16.08,
-       "price": 179.08
-      },
-      {
-       "symbol": "DBK.DE",
-       "name": "Deutsche Bank",
-       "pct": -14.61,
-       "price": 28.1
-      },
-      {
-       "symbol": "ADS.DE",
-       "name": "Adidas",
-       "pct": -9.92,
-       "price": 159.45
-      },
-      {
-       "symbol": "SIE.DE",
-       "name": "Siemens",
-       "pct": -9.91,
-       "price": 245.55
-      },
-      {
-       "symbol": "MBG.DE",
-       "name": "Mercedes-Benz Group",
-       "pct": -9.44,
-       "price": 36.61
-      },
-      {
-       "symbol": "DHL.DE",
-       "name": "Deutsche Post",
-       "pct": -9.15,
-       "price": 55.42
-      },
-      {
-       "symbol": "BAS.DE",
-       "name": "BASF",
-       "pct": -8.96,
-       "price": 48.92
-      },
-      {
-       "symbol": "BNR.DE",
-       "name": "Brenntag",
-       "pct": -8.91,
-       "price": 52.96
-      },
-      {
-       "symbol": "IFX.DE",
-       "name": "Infineon Technologies",
-       "pct": -8.23,
-       "price": 45.19
-      }
-     ],
-     "count": 40
-    }
-   },
-   "diag": {
-    "now_local": "2026-12-17T12:14+01:00",
-    "session_open": true,
-    "filled": 0,
-    "last_days": {
-     "2026-12-11": 40,
-     "2026-12-14": 40,
-     "2026-12-15": 40,
-     "2026-12-16": 40,
-     "2026-12-17": 40
-    }
-   },
-   "label": "Deutschland",
-   "index": "DAX 40",
-   "currency": "EUR"
-  },
-  "us": {
-   "asof": "2026-12-16",
-   "members": 503,
-   "priced": 503,
-   "periods": {
-    "d1": {
-     "label": "Vortag",
-     "from": "2026-12-15",
-     "to": "2026-12-16",
-     "gainers": [
-      {
-       "symbol": "JBL",
-       "name": "Jabil",
-       "pct": 20.99,
-       "price": 287.42
-      },
-      {
-       "symbol": "CIEN",
-       "name": "Ciena",
-       "pct": 13.68,
-       "price": 279.42
-      },
-      {
-       "symbol": "P",
-       "name": "Everpure",
-       "pct": 11.88,
-       "price": 121.16
-      },
-      {
-       "symbol": "SNDK",
-       "name": "Sandisk",
-       "pct": 11.87,
-       "price": 92.01
-      },
-      {
-       "symbol": "STX",
-       "name": "Seagate Technology",
-       "pct": 11.14,
-       "price": 567.56
-      },
-      {
-       "symbol": "WDC",
-       "name": "Western Digital",
-       "pct": 11.06,
-       "price": 347.8
-      },
-      {
-       "symbol": "AMD",
-       "name": "Advanced Micro Devices",
-       "pct": 9.3,
-       "price": 454.45
-      },
-      {
-       "symbol": "SMCI",
-       "name": "Supermicro",
-       "pct": 9.25,
-       "price": 23.04
-      },
-      {
-       "symbol": "FLEX",
-       "name": "Flex Ltd.",
-       "pct": 9.15,
-       "price": 81.51
-      },
-      {
-       "symbol": "TER",
-       "name": "Teradyne",
-       "pct": 9.07,
-       "price": 237.69
-      }
-     ],
-     "losers": [
-      {
-       "symbol": "LVS",
-       "name": "Las Vegas Sands",
-       "pct": -6.09,
-       "price": 34.24
-      },
-      {
-       "symbol": "CMG",
-       "name": "Chipotle Mexican Grill",
-       "pct": -4.42,
-       "price": 35.46
-      },
-      {
-       "symbol": "COIN",
-       "name": "Coinbase",
-       "pct": -4.13,
-       "price": 86.57
-      },
-      {
-       "symbol": "PFE",
-       "name": "Pfizer",
-       "pct": -4.1,
-       "price": 25.5
-      },
-      {
-       "symbol": "HSY",
-       "name": "Hershey Company (The)",
-       "pct": -3.54,
-       "price": 167.28
-      },
-      {
-       "symbol": "LYB",
-       "name": "LyondellBasell",
-       "pct": -3.32,
-       "price": 44.88
-      },
-      {
-       "symbol": "UAL",
-       "name": "United Airlines Holdings",
-       "pct": -3.04,
-       "price": 104.75
-      },
-      {
-       "symbol": "ACN",
-       "name": "Accenture",
-       "pct": -3.02,
-       "price": 220.9
-      },
-      {
-       "symbol": "TTWO",
-       "name": "Take-Two Interactive",
-       "pct": -2.94,
-       "price": 201.58
-      },
-      {
-       "symbol": "HRL",
-       "name": "Hormel Foods",
-       "pct": -2.93,
-       "price": 18.2
-      }
-     ],
-     "count": 503
-    },
-    "w1": {
-     "label": "1 Woche",
-     "from": "2026-12-09",
-     "to": "2026-12-16",
-     "gainers": [
-      {
-       "symbol": "JBL",
-       "name": "Jabil",
-       "pct": 19.66,
-       "price": 287.42
-      },
-      {
-       "symbol": "SKYD",
-       "name": "Skydance",
-       "pct": 18.45,
-       "price": 7.64
-      },
-      {
-       "symbol": "AVGO",
-       "name": "Broadcom",
-       "pct": 14.01,
-       "price": 360.68
-      },
-      {
-       "symbol": "FLEX",
-       "name": "Flex Ltd.",
-       "pct": 13.75,
-       "price": 81.51
-      },
-      {
-       "symbol": "ORCL",
-       "name": "Oracle Corporation",
-       "pct": 13.16,
-       "price": 112.42
-      },
-      {
-       "symbol": "WDC",
-       "name": "Western Digital",
-       "pct": 10.37,
-       "price": 347.8
-      },
-      {
-       "symbol": "FFIV",
-       "name": "F5, Inc.",
-       "pct": 8.88,
-       "price": 436.95
-      },
-      {
-       "symbol": "MU",
-       "name": "Micron Technology",
-       "pct": 8.48,
-       "price": 801.79
-      },
-      {
-       "symbol": "LITE",
-       "name": "Lumentum",
-       "pct": 8.21,
-       "price": 630.44
-      },
-      {
-       "symbol": "COHR",
-       "name": "Coherent Corp.",
-       "pct": 7.57,
-       "price": 258.98
-      }
-     ],
-     "losers": [
-      {
-       "symbol": "COIN",
-       "name": "Coinbase",
-       "pct": -19.39,
-       "price": 86.57
-      },
-      {
-       "symbol": "TTWO",
-       "name": "Take-Two Interactive",
-       "pct": -16.19,
-       "price": 201.58
-      },
-      {
-       "symbol": "LYB",
-       "name": "LyondellBasell",
-       "pct": -15.32,
-       "price": 44.88
-      },
-      {
-       "symbol": "APA",
-       "name": "APA Corporation",
-       "pct": -15.24,
-       "price": 38.05
-      },
-      {
-       "symbol": "BMY",
-       "name": "Bristol Myers Squibb",
-       "pct": -14.26,
-       "price": 53.46
-      },
-      {
-       "symbol": "PFG",
-       "name": "Principal Financial Group",
-       "pct": -14.01,
-       "price": 92.41
-      },
-      {
-       "symbol": "SLB",
-       "name": "Schlumberger",
-       "pct": -13.79,
-       "price": 41.9
-      },
-      {
-       "symbol": "MET",
-       "name": "MetLife",
-       "pct": -13.19,
-       "price": 85.99
-      },
-      {
-       "symbol": "HOOD",
-       "name": "Robinhood Markets",
-       "pct": -13.11,
-       "price": 64.6
-      },
-      {
-       "symbol": "CMG",
-       "name": "Chipotle Mexican Grill",
-       "pct": -13.09,
-       "price": 35.46
-      }
-     ],
-     "count": 503
-    },
-    "m1": {
-     "label": "1 Monat",
-     "from": "2026-11-16",
-     "to": "2026-12-16",
-     "gainers": [
-      {
-       "symbol": "PANW",
-       "name": "Palo Alto Networks",
-       "pct": 44.03,
-       "price": 455.27
-      },
-      {
-       "symbol": "FFIV",
-       "name": "F5, Inc.",
-       "pct": 43.41,
-       "price": 436.95
-      },
-      {
-       "symbol": "FTNT",
-       "name": "Fortinet",
-       "pct": 41.26,
-       "price": 174.13
-      },
-      {
-       "symbol": "AKAM",
-       "name": "Akamai Technologies",
-       "pct": 31.13,
-       "price": 110.35
-      },
-      {
-       "symbol": "AXON",
-       "name": "Axon Enterprise",
-       "pct": 27.69,
-       "price": 391.28
-      },
-      {
-       "symbol": "COHR",
-       "name": "Coherent Corp.",
-       "pct": 27.31,
-       "price": 258.98
-      },
-      {
-       "symbol": "CSCO",
-       "name": "Cisco",
-       "pct": 27.12,
-       "price": 120.15
-      },
-      {
-       "symbol": "CHTR",
-       "name": "Charter Communications",
-       "pct": 24.04,
-       "price": 172.35
-      },
-      {
-       "symbol": "WDC",
-       "name": "Western Digital",
-       "pct": 23.87,
-       "price": 347.8
-      },
-      {
-       "symbol": "BIIB",
-       "name": "Biogen",
-       "pct": 18.76,
-       "price": 298.86
-      }
-     ],
-     "losers": [
-      {
-       "symbol": "COIN",
-       "name": "Coinbase",
-       "pct": -27.76,
-       "price": 86.57
-      },
-      {
-       "symbol": "WSM",
-       "name": "Williams-Sonoma, Inc.",
-       "pct": -27.67,
-       "price": 182.3
-      },
-      {
-       "symbol": "CRM",
-       "name": "Salesforce",
-       "pct": -27.03,
-       "price": 156.77
-      },
-      {
-       "symbol": "LYB",
-       "name": "LyondellBasell",
-       "pct": -26.35,
-       "price": 44.88
-      },
-      {
-       "symbol": "FISV",
-       "name": "Fiserv",
-       "pct": -25.58,
-       "price": 47.12
-      },
-      {
-       "symbol": "NOW",
-       "name": "ServiceNow",
-       "pct": -23.61,
-       "price": 75.91
-      },
-      {
-       "symbol": "INTU",
-       "name": "Intuit",
-       "pct": -21.9,
-       "price": 269.89
-      },
-      {
-       "symbol": "NVDA",
-       "name": "Nvidia",
-       "pct": -20.92,
-       "price": 123.28
-      },
-      {
-       "symbol": "DOW",
-       "name": "Dow Inc.",
-       "pct": -20.77,
-       "price": 25.03
-      },
-      {
-       "symbol": "CNC",
-       "name": "Centene Corporation",
-       "pct": -20.48,
-       "price": 59.46
-      }
-     ],
-     "count": 503
-    }
-   },
-   "diag": {
-    "now_local": "2026-12-17T06:14-05:00",
-    "session_open": true,
-    "filled": 0,
-    "last_days": {
-     "2026-12-10": 503,
-     "2026-12-11": 503,
-     "2026-12-14": 503,
-     "2026-12-15": 503,
-     "2026-12-16": 503
-    }
-   },
-   "label": "USA",
-   "index": "S&P 500",
-   "currency": "USD"
-  },
-  "cn": {
    "asof": "2026-12-17",
-   "members": 300,
-   "priced": 297,
+   "members": 40,
+   "priced": 39,
    "periods": {
     "d1": {
      "label": "Vortag",
@@ -836,129 +12,129 @@
      "to": "2026-12-17",
      "gainers": [
       {
-       "symbol": "688561.SS",
-       "name": "Qi An Xin Technology Group",
-       "pct": 4.09,
-       "price": 30.0
+       "symbol": "IFX.DE",
+       "name": "Infineon Technologies",
+       "pct": 6.13,
+       "price": 47.96
       },
       {
-       "symbol": "603501.SS",
-       "name": "Will Semiconductor",
-       "pct": 4.08,
-       "price": 82.43
+       "symbol": "ENR.DE",
+       "name": "Siemens Energy",
+       "pct": 5.65,
+       "price": 130.8
       },
       {
-       "symbol": "600183.SS",
-       "name": "Shengyi Technology",
-       "pct": 3.25,
-       "price": 66.68
+       "symbol": "SIE.DE",
+       "name": "Siemens",
+       "pct": 3.71,
+       "price": 254.65
       },
       {
-       "symbol": "688126.SS",
-       "name": "National Silicon Industry Group",
-       "pct": 3.15,
-       "price": 26.18
+       "symbol": "DBK.DE",
+       "name": "Deutsche Bank",
+       "pct": 3.56,
+       "price": 29.1
       },
       {
-       "symbol": "002475.SZ",
-       "name": "Luxshare Precision Industry",
-       "pct": 3.1,
-       "price": 48.89
+       "symbol": "FME.DE",
+       "name": "Fresenius Medical Care",
+       "pct": 2.61,
+       "price": 38.17
       },
       {
-       "symbol": "601872.SS",
-       "name": "China Merchants Energy Shipping",
-       "pct": 3.03,
-       "price": 14.94
+       "symbol": "SAP.DE",
+       "name": "SAP",
+       "pct": 2.38,
+       "price": 183.34
       },
       {
-       "symbol": "300408.SZ",
-       "name": "Chaozhou Three-Circle",
-       "pct": 2.94,
-       "price": 69.59
+       "symbol": "DTE.DE",
+       "name": "Deutsche Telekom",
+       "pct": 1.6,
+       "price": 27.36
       },
       {
-       "symbol": "300308.SZ",
-       "name": "Zhongji Innolight",
-       "pct": 2.92,
-       "price": 457.99
+       "symbol": "RWE.DE",
+       "name": "RWE",
+       "pct": 1.55,
+       "price": 58.8
       },
       {
-       "symbol": "601899.SS",
-       "name": "Zijin Mining Group",
-       "pct": 2.43,
-       "price": 25.25
+       "symbol": "SHL.DE",
+       "name": "Siemens Healthineers",
+       "pct": 1.49,
+       "price": 44.31
       },
       {
-       "symbol": "601138.SS",
-       "name": "Foxconn Industrial Internet",
-       "pct": 2.41,
-       "price": 38.68
+       "symbol": "DHL.DE",
+       "name": "Deutsche Post",
+       "pct": 1.23,
+       "price": 56.1
       }
      ],
      "losers": [
       {
-       "symbol": "600276.SS",
-       "name": "Jiangsu Hengrui Medicine",
-       "pct": -5.3,
-       "price": 45.55
+       "symbol": "BEI.DE",
+       "name": "Beiersdorf",
+       "pct": -3.07,
+       "price": 76.42
       },
       {
-       "symbol": "002459.SZ",
-       "name": "JA Solar Technology",
-       "pct": -3.45,
-       "price": 5.04
+       "symbol": "DB1.DE",
+       "name": "Deutsche Börse",
+       "pct": -1.86,
+       "price": 306.2
       },
       {
-       "symbol": "688303.SS",
-       "name": "XinJiang Daqo New Energy",
-       "pct": -3.33,
-       "price": 17.44
+       "symbol": "SY1.DE",
+       "name": "Symrise",
+       "pct": -1.75,
+       "price": 96.64
       },
       {
-       "symbol": "688599.SS",
-       "name": "Trina Solar",
-       "pct": -3.13,
-       "price": 8.05
+       "symbol": "BAYN.DE",
+       "name": "Bayer",
+       "pct": -1.63,
+       "price": 54.16
       },
       {
-       "symbol": "601689.SS",
-       "name": "Ningbo Tuopu Group",
-       "pct": -2.97,
-       "price": 52.58
+       "symbol": "ZAL.DE",
+       "name": "Zalando",
+       "pct": -1.47,
+       "price": 26.09
       },
       {
-       "symbol": "003816.SZ",
-       "name": "CGN Power",
-       "pct": -2.9,
-       "price": 4.69
+       "symbol": "HEI.DE",
+       "name": "Heidelberg Materials",
+       "pct": -1.17,
+       "price": 164.05
       },
       {
-       "symbol": "600438.SS",
-       "name": "Tongwei Company",
-       "pct": -2.7,
-       "price": 11.88
+       "symbol": "PAH3.DE",
+       "name": "Porsche SE",
+       "pct": -1.08,
+       "price": 22.84
       },
       {
-       "symbol": "605499.SS",
-       "name": "Eastroc Beverage (Group)",
-       "pct": -2.63,
-       "price": 117.47
+       "symbol": "ADS.DE",
+       "name": "Adidas",
+       "pct": -1.03,
+       "price": 157.8
       },
       {
-       "symbol": "601633.SS",
-       "name": "Great Wall Motor",
-       "pct": -2.59,
-       "price": 12.05
+       "symbol": "HEN3.DE",
+       "name": "Henkel",
+       "pct": -0.99,
+       "price": 85.7
       },
       {
-       "symbol": "000786.SZ",
-       "name": "Beijing New Building Materials Public",
-       "pct": -2.53,
-       "price": 16.17
+       "symbol": "EOAN.DE",
+       "name": "E.ON",
+       "pct": -0.82,
+       "price": 18.65
       }
      ],
-     "count": 297
+     "count": 39
     },
     "w1": {
      "label": "1 Woche",
@@ -966,129 +142,129 @@
      "to": "2026-12-17",
      "gainers": [
       {
-       "symbol": "601799.SS",
-       "name": "Changzhou Xingyu Automotive Lighting Systems",
-       "pct": 11.09,
-       "price": 66.5
+       "symbol": "IFX.DE",
+       "name": "Infineon Technologies",
+       "pct": 5.19,
+       "price": 47.96
       },
       {
-       "symbol": "300308.SZ",
-       "name": "Zhongji Innolight",
-       "pct": 10.75,
-       "price": 457.99
+       "symbol": "BMW.DE",
+       "name": "BMW",
+       "pct": 4.37,
+       "price": 58.26
       },
       {
-       "symbol": "601689.SS",
-       "name": "Ningbo Tuopu Group",
-       "pct": 9.79,
-       "price": 52.58
+       "symbol": "ENR.DE",
+       "name": "Siemens Energy",
+       "pct": 4.36,
+       "price": 130.8
       },
       {
-       "symbol": "603501.SS",
-       "name": "Will Semiconductor",
-       "pct": 9.32,
-       "price": 82.43
+       "symbol": "FME.DE",
+       "name": "Fresenius Medical Care",
+       "pct": 2.47,
+       "price": 38.17
       },
       {
-       "symbol": "300450.SZ",
-       "name": "WUXI LEAD INTELLIGENT EQUIPMENT",
-       "pct": 8.14,
-       "price": 29.88
+       "symbol": "VOW3.DE",
+       "name": "Volkswagen Group",
+       "pct": 2.02,
+       "price": 64.54
       },
       {
-       "symbol": "002920.SZ",
-       "name": "Huizhou Desay SV Automotive",
-       "pct": 7.85,
-       "price": 79.96
+       "symbol": "DTE.DE",
+       "name": "Deutsche Telekom",
+       "pct": 1.98,
+       "price": 27.36
       },
       {
-       "symbol": "601100.SS",
-       "name": "Jiangsu Hengli Hydraulic",
-       "pct": 7.66,
-       "price": 112.77
+       "symbol": "SHL.DE",
+       "name": "Siemens Healthineers",
+       "pct": 1.98,
+       "price": 44.31
       },
       {
-       "symbol": "002475.SZ",
-       "name": "Luxshare Precision Industry",
-       "pct": 7.07,
-       "price": 48.89
+       "symbol": "PAH3.DE",
+       "name": "Porsche SE",
+       "pct": 0.93,
+       "price": 22.84
       },
       {
-       "symbol": "002241.SZ",
-       "name": "GoerTek",
-       "pct": 5.82,
-       "price": 22.53
+       "symbol": "MBG.DE",
+       "name": "Mercedes-Benz Group",
+       "pct": 0.83,
+       "price": 36.42
       },
       {
-       "symbol": "601800.SS",
-       "name": "China Communications Construction Company",
-       "pct": 5.77,
-       "price": 6.42
+       "symbol": "CON.DE",
+       "name": "Continental",
+       "pct": 0.67,
+       "price": 74.92
       }
      ],
      "losers": [
       {
-       "symbol": "000596.SZ",
-       "name": "Anhui Gujing Distillery",
-       "pct": -10.33,
-       "price": 106.18
+       "symbol": "HEI.DE",
+       "name": "Heidelberg Materials",
+       "pct": -11.25,
+       "price": 164.05
       },
       {
-       "symbol": "605117.SS",
-       "name": "Ningbo Deye Technology",
-       "pct": -8.13,
-       "price": 63.48
+       "symbol": "ZAL.DE",
+       "name": "Zalando",
+       "pct": -7.25,
+       "price": 26.09
       },
       {
-       "symbol": "300751.SZ",
-       "name": "Suzhou Maxwell Technologies",
-       "pct": -7.93,
-       "price": 128.56
+       "symbol": "MTX.DE",
+       "name": "MTU Aero Engines",
+       "pct": -6.17,
+       "price": 331.4
       },
       {
-       "symbol": "688041.SS",
-       "name": "Hygon Information Technology",
-       "pct": -7.78,
-       "price": 194.4
+       "symbol": "DHL.DE",
+       "name": "Deutsche Post",
+       "pct": -5.94,
+       "price": 56.1
       },
       {
-       "symbol": "688256.SS",
-       "name": "Cambricon Technologies",
-       "pct": -7.1,
-       "price": 947.04
+       "symbol": "EOAN.DE",
+       "name": "E.ON",
+       "pct": -4.92,
+       "price": 18.65
       },
       {
-       "symbol": "600276.SS",
-       "name": "Jiangsu Hengrui Medicine",
-       "pct": -6.62,
-       "price": 45.55
+       "symbol": "ADS.DE",
+       "name": "Adidas",
+       "pct": -4.33,
+       "price": 157.8
       },
       {
-       "symbol": "603369.SS",
-       "name": "Jiangsu King's Luck Brewery Joint-Stock",
-       "pct": -6.37,
-       "price": 32.31
+       "symbol": "SIE.DE",
+       "name": "Siemens",
+       "pct": -4.19,
+       "price": 254.65
       },
       {
-       "symbol": "601872.SS",
-       "name": "China Merchants Energy Shipping",
-       "pct": -6.33,
-       "price": 14.94
+       "symbol": "DBK.DE",
+       "name": "Deutsche Bank",
+       "pct": -3.9,
+       "price": 29.1
       },
       {
-       "symbol": "000002.SZ",
-       "name": "China Vanke",
-       "pct": -6.29,
-       "price": 2.98
+       "symbol": "BEI.DE",
+       "name": "Beiersdorf",
+       "pct": -3.49,
+       "price": 76.42
       },
       {
-       "symbol": "000938.SZ",
-       "name": "Unisplendour",
-       "pct": -6.2,
-       "price": 24.68
+       "symbol": "DB1.DE",
+       "name": "Deutsche Börse",
+       "pct": -3.47,
+       "price": 306.2
       }
      ],
-     "count": 297
+     "count": 39
     },
     "m1": {
      "label": "1 Monat",
@@ -1096,141 +272,965 @@
      "to": "2026-12-17",
      "gainers": [
       {
-       "symbol": "300454.SZ",
-       "name": "Sangfor Technologies",
-       "pct": 32.06,
-       "price": 143.95
+       "symbol": "VNA.DE",
+       "name": "Vonovia",
+       "pct": 6.54,
+       "price": 17.91
       },
       {
-       "symbol": "688126.SS",
-       "name": "National Silicon Industry Group",
-       "pct": 29.16,
-       "price": 26.18
+       "symbol": "CON.DE",
+       "name": "Continental",
+       "pct": 5.52,
+       "price": 74.92
       },
       {
-       "symbol": "601100.SS",
-       "name": "Jiangsu Hengli Hydraulic",
-       "pct": 29.06,
-       "price": 112.77
+       "symbol": "ENR.DE",
+       "name": "Siemens Energy",
+       "pct": 4.64,
+       "price": 130.8
+      },
+      {
+       "symbol": "BMW.DE",
+       "name": "BMW",
+       "pct": 3.85,
+       "price": 58.26
+      },
+      {
+       "symbol": "DTG.DE",
+       "name": "Daimler Truck",
+       "pct": 3.57,
+       "price": 43.51
+      },
+      {
+       "symbol": "RHM.DE",
+       "name": "Rheinmetall",
+       "pct": 3.47,
+       "price": 787.3
+      },
+      {
+       "symbol": "SHL.DE",
+       "name": "Siemens Healthineers",
+       "pct": 2.33,
+       "price": 44.31
+      },
+      {
+       "symbol": "RWE.DE",
+       "name": "RWE",
+       "pct": 1.91,
+       "price": 58.8
+      },
+      {
+       "symbol": "SY1.DE",
+       "name": "Symrise",
+       "pct": 1.77,
+       "price": 96.64
+      },
+      {
+       "symbol": "DTE.DE",
+       "name": "Deutsche Telekom",
+       "pct": 0.88,
+       "price": 27.36
+      }
+     ],
+     "losers": [
+      {
+       "symbol": "CBK.DE",
+       "name": "Commerzbank",
+       "pct": -18.82,
+       "price": 31.71
+      },
+      {
+       "symbol": "ADS.DE",
+       "name": "Adidas",
+       "pct": -9.18,
+       "price": 157.8
+      },
+      {
+       "symbol": "SAP.DE",
+       "name": "SAP",
+       "pct": -9.01,
+       "price": 183.34
+      },
+      {
+       "symbol": "BNR.DE",
+       "name": "Brenntag",
+       "pct": -7.94,
+       "price": 53.32
+      },
+      {
+       "symbol": "ZAL.DE",
+       "name": "Zalando",
+       "pct": -7.94,
+       "price": 26.09
+      },
+      {
+       "symbol": "MBG.DE",
+       "name": "Mercedes-Benz Group",
+       "pct": -7.89,
+       "price": 36.42
+      },
+      {
+       "symbol": "HEI.DE",
+       "name": "Heidelberg Materials",
+       "pct": -7.55,
+       "price": 164.05
+      },
+      {
+       "symbol": "BEI.DE",
+       "name": "Beiersdorf",
+       "pct": -7.44,
+       "price": 76.42
+      },
+      {
+       "symbol": "DHL.DE",
+       "name": "Deutsche Post",
+       "pct": -6.81,
+       "price": 56.1
+      },
+      {
+       "symbol": "BAS.DE",
+       "name": "BASF",
+       "pct": -6.22,
+       "price": 48.99
+      }
+     ],
+     "count": 39
+    }
+   },
+   "diag": {
+    "now_local": "2026-12-18T11:46+01:00",
+    "session_open": true,
+    "filled": 0,
+    "last_days": {
+     "2026-12-14": 39,
+     "2026-12-15": 39,
+     "2026-12-16": 39,
+     "2026-12-17": 39,
+     "2026-12-18": 39
+    }
+   },
+   "label": "Deutschland",
+   "index": "DAX 40",
+   "currency": "EUR"
+  },
+  "us": {
+   "asof": "2026-12-17",
+   "members": 503,
+   "priced": 503,
+   "periods": {
+    "d1": {
+     "label": "Vortag",
+     "from": "2026-12-16",
+     "to": "2026-12-17",
+     "gainers": [
+      {
+       "symbol": "HOOD",
+       "name": "Robinhood Markets",
+       "pct": 12.12,
+       "price": 72.43
+      },
+      {
+       "symbol": "NVDA",
+       "name": "Nvidia",
+       "pct": 11.75,
+       "price": 137.77
+      },
+      {
+       "symbol": "AMD",
+       "name": "Advanced Micro Devices",
+       "pct": 11.6,
+       "price": 507.18
+      },
+      {
+       "symbol": "MPWR",
+       "name": "Monolithic Power Systems",
+       "pct": 11.38,
+       "price": 1539.97
+      },
+      {
+       "symbol": "STX",
+       "name": "Seagate Technology",
+       "pct": 11.14,
+       "price": 630.78
+      },
+      {
+       "symbol": "MRVL",
+       "name": "Marvell Technology",
+       "pct": 11.02,
+       "price": 176.69
+      },
+      {
+       "symbol": "COHR",
+       "name": "Coherent Corp.",
+       "pct": 10.96,
+       "price": 287.37
+      },
+      {
+       "symbol": "LITE",
+       "name": "Lumentum",
+       "pct": 10.94,
+       "price": 699.42
+      },
+      {
+       "symbol": "SKYD",
+       "name": "Skydance",
+       "pct": 10.6,
+       "price": 8.45
+      },
+      {
+       "symbol": "BE",
+       "name": "Bloom Energy",
+       "pct": 10.51,
+       "price": 212.21
+      }
+     ],
+     "losers": [
+      {
+       "symbol": "LEN",
+       "name": "Lennar",
+       "pct": -5.49,
+       "price": 66.09
+      },
+      {
+       "symbol": "TKO",
+       "name": "TKO Group Holdings",
+       "pct": -4.86,
+       "price": 210.54
+      },
+      {
+       "symbol": "FICO",
+       "name": "Fair Isaac",
+       "pct": -3.78,
+       "price": 633.13
+      },
+      {
+       "symbol": "ACN",
+       "name": "Accenture",
+       "pct": -3.13,
+       "price": 213.98
+      },
+      {
+       "symbol": "GDDY",
+       "name": "GoDaddy",
+       "pct": -2.74,
+       "price": 98.83
+      },
+      {
+       "symbol": "CMG",
+       "name": "Chipotle Mexican Grill",
+       "pct": -2.45,
+       "price": 34.59
+      },
+      {
+       "symbol": "FDS",
+       "name": "FactSet",
+       "pct": -2.38,
+       "price": 295.31
+      },
+      {
+       "symbol": "HAS",
+       "name": "Hasbro",
+       "pct": -2.33,
+       "price": 115.15
+      },
+      {
+       "symbol": "LYV",
+       "name": "Live Nation Entertainment",
+       "pct": -2.28,
+       "price": 188.12
+      },
+      {
+       "symbol": "RKT",
+       "name": "Rocket Companies",
+       "pct": -2.13,
+       "price": 15.19
+      }
+     ],
+     "count": 503
+    },
+    "w1": {
+     "label": "1 Woche",
+     "from": "2026-12-10",
+     "to": "2026-12-17",
+     "gainers": [
+      {
+       "symbol": "JBL",
+       "name": "Jabil",
+       "pct": 33.3,
+       "price": 308.0
+      },
+      {
+       "symbol": "FLEX",
+       "name": "Flex Ltd.",
+       "pct": 30.87,
+       "price": 87.2
+      },
+      {
+       "symbol": "WDC",
+       "name": "Western Digital",
+       "pct": 28.07,
+       "price": 380.03
+      },
+      {
+       "symbol": "CIEN",
+       "name": "Ciena",
+       "pct": 27.55,
+       "price": 297.93
+      },
+      {
+       "symbol": "LITE",
+       "name": "Lumentum",
+       "pct": 26.57,
+       "price": 699.42
+      },
+      {
+       "symbol": "STX",
+       "name": "Seagate Technology",
+       "pct": 25.01,
+       "price": 630.78
+      },
+      {
+       "symbol": "AMD",
+       "name": "Advanced Micro Devices",
+       "pct": 24.48,
+       "price": 507.18
+      },
+      {
+       "symbol": "ORCL",
+       "name": "Oracle Corporation",
+       "pct": 24.03,
+       "price": 120.01
+      },
+      {
+       "symbol": "SKYD",
+       "name": "Skydance",
+       "pct": 21.93,
+       "price": 8.45
+      },
+      {
+       "symbol": "MRVL",
+       "name": "Marvell Technology",
+       "pct": 21.71,
+       "price": 176.69
+      }
+     ],
+     "losers": [
+      {
+       "symbol": "LEN",
+       "name": "Lennar",
+       "pct": -12.86,
+       "price": 66.09
+      },
+      {
+       "symbol": "CMG",
+       "name": "Chipotle Mexican Grill",
+       "pct": -12.21,
+       "price": 34.59
+      },
+      {
+       "symbol": "BMY",
+       "name": "Bristol Myers Squibb",
+       "pct": -11.59,
+       "price": 53.93
+      },
+      {
+       "symbol": "ACN",
+       "name": "Accenture",
+       "pct": -10.86,
+       "price": 213.98
+      },
+      {
+       "symbol": "APA",
+       "name": "APA Corporation",
+       "pct": -10.19,
+       "price": 39.14
+      },
+      {
+       "symbol": "EQT",
+       "name": "EQT Corporation",
+       "pct": -10.19,
+       "price": 45.74
+      },
+      {
+       "symbol": "TTWO",
+       "name": "Take-Two Interactive",
+       "pct": -8.99,
+       "price": 205.49
+      },
+      {
+       "symbol": "GILD",
+       "name": "Gilead Sciences",
+       "pct": -8.28,
+       "price": 154.56
+      },
+      {
+       "symbol": "FANG",
+       "name": "Diamondback Energy",
+       "pct": -7.76,
+       "price": 166.49
+      },
+      {
+       "symbol": "LYB",
+       "name": "LyondellBasell",
+       "pct": -7.74,
+       "price": 46.5
+      }
+     ],
+     "count": 503
+    },
+    "m1": {
+     "label": "1 Monat",
+     "from": "2026-11-17",
+     "to": "2026-12-17",
+     "gainers": [
+      {
+       "symbol": "PANW",
+       "name": "Palo Alto Networks",
+       "pct": 50.66,
+       "price": 465.99
+      },
+      {
+       "symbol": "FFIV",
+       "name": "F5, Inc.",
+       "pct": 44.8,
+       "price": 441.85
+      },
+      {
+       "symbol": "FTNT",
+       "name": "Fortinet",
+       "pct": 44.16,
+       "price": 179.48
+      },
+      {
+       "symbol": "AXON",
+       "name": "Axon Enterprise",
+       "pct": 38.86,
+       "price": 414.61
+      },
+      {
+       "symbol": "COHR",
+       "name": "Coherent Corp.",
+       "pct": 36.28,
+       "price": 287.37
+      },
+      {
+       "symbol": "WDC",
+       "name": "Western Digital",
+       "pct": 34.2,
+       "price": 380.03
+      },
+      {
+       "symbol": "AKAM",
+       "name": "Akamai Technologies",
+       "pct": 32.82,
+       "price": 112.42
+      },
+      {
+       "symbol": "CSCO",
+       "name": "Cisco",
+       "pct": 31.66,
+       "price": 125.22
+      },
+      {
+       "symbol": "JBL",
+       "name": "Jabil",
+       "pct": 26.43,
+       "price": 308.0
+      },
+      {
+       "symbol": "STX",
+       "name": "Seagate Technology",
+       "pct": 25.06,
+       "price": 630.78
+      }
+     ],
+     "losers": [
+      {
+       "symbol": "WSM",
+       "name": "Williams-Sonoma, Inc.",
+       "pct": -27.89,
+       "price": 180.3
+      },
+      {
+       "symbol": "LYB",
+       "name": "LyondellBasell",
+       "pct": -22.45,
+       "price": 46.5
+      },
+      {
+       "symbol": "FISV",
+       "name": "Fiserv",
+       "pct": -21.62,
+       "price": 48.84
+      },
+      {
+       "symbol": "LEN",
+       "name": "Lennar",
+       "pct": -19.74,
+       "price": 66.09
+      },
+      {
+       "symbol": "COIN",
+       "name": "Coinbase",
+       "pct": -19.26,
+       "price": 92.87
+      },
+      {
+       "symbol": "HRL",
+       "name": "Hormel Foods",
+       "pct": -18.16,
+       "price": 18.48
+      },
+      {
+       "symbol": "CRM",
+       "name": "Salesforce",
+       "pct": -17.91,
+       "price": 159.24
+      },
+      {
+       "symbol": "DOW",
+       "name": "Dow Inc.",
+       "pct": -16.95,
+       "price": 25.75
+      },
+      {
+       "symbol": "APA",
+       "name": "APA Corporation",
+       "pct": -16.51,
+       "price": 39.14
+      },
+      {
+       "symbol": "EBAY",
+       "name": "eBay Inc.",
+       "pct": -15.74,
+       "price": 99.63
+      }
+     ],
+     "count": 503
+    }
+   },
+   "diag": {
+    "now_local": "2026-12-18T05:47-05:00",
+    "session_open": true,
+    "filled": 0,
+    "last_days": {
+     "2026-12-11": 503,
+     "2026-12-14": 503,
+     "2026-12-15": 503,
+     "2026-12-16": 503,
+     "2026-12-17": 503
+    }
+   },
+   "label": "USA",
+   "index": "S&P 500",
+   "currency": "USD"
+  },
+  "cn": {
+   "asof": "2026-12-18",
+   "members": 300,
+   "priced": 297,
+   "periods": {
+    "d1": {
+     "label": "Vortag",
+     "from": "2026-12-17",
+     "to": "2026-12-18",
+     "gainers": [
+      {
+       "symbol": "600515.SS",
+       "name": "Hainan Airport Infrastructure",
+       "pct": 3.88,
+       "price": 2.41
+      },
+      {
+       "symbol": "688187.SS",
+       "name": "Zhuzhou CRRC Times Electric",
+       "pct": 3.7,
+       "price": 49.66
+      },
+      {
+       "symbol": "300759.SZ",
+       "name": "Pharmaron Beijing",
+       "pct": 3.69,
+       "price": 47.49
+      },
+      {
+       "symbol": "600989.SS",
+       "name": "Ningxia Baofeng Energy Group",
+       "pct": 2.63,
+       "price": 21.49
+      },
+      {
+       "symbol": "002001.SZ",
+       "name": "Zhejiang NHU",
+       "pct": 2.5,
+       "price": 25.79
+      },
+      {
+       "symbol": "002648.SZ",
+       "name": "SATELLITE CHEMICAL",
+       "pct": 2.47,
+       "price": 26.1
+      },
+      {
+       "symbol": "601919.SS",
+       "name": "China Cosco Holdings",
+       "pct": 2.31,
+       "price": 17.74
+      },
+      {
+       "symbol": "601021.SS",
+       "name": "Spring Airlines",
+       "pct": 2.11,
+       "price": 46.45
+      },
+      {
+       "symbol": "600426.SS",
+       "name": "Shandong Hualu-Hengsheng Chemical",
+       "pct": 2.1,
+       "price": 18.46
+      },
+      {
+       "symbol": "600519.SS",
+       "name": "Kweichow Moutai",
+       "pct": 2.02,
+       "price": 1516.44
+      }
+     ],
+     "losers": [
+      {
+       "symbol": "600606.SS",
+       "name": "China Development Holdings",
+       "pct": -10.09,
+       "price": 0.98
+      },
+      {
+       "symbol": "000069.SZ",
+       "name": "Shenzhen Overseas Chinese Town Company",
+       "pct": -6.38,
+       "price": 1.32
+      },
+      {
+       "symbol": "601689.SS",
+       "name": "Ningbo Tuopu Group",
+       "pct": -5.38,
+       "price": 49.75
+      },
+      {
+       "symbol": "002050.SZ",
+       "name": "ZHEJIANG SANHUA INTELLIGENT CONTROLS",
+       "pct": -3.83,
+       "price": 34.16
+      },
+      {
+       "symbol": "600745.SS",
+       "name": "Wingtech",
+       "pct": -3.64,
+       "price": 9.52
+      },
+      {
+       "symbol": "300751.SZ",
+       "name": "Suzhou Maxwell Technologies",
+       "pct": -3.62,
+       "price": 123.91
+      },
+      {
+       "symbol": "601360.SS",
+       "name": "360 Security Technology",
+       "pct": -3.4,
+       "price": 7.96
+      },
+      {
+       "symbol": "600588.SS",
+       "name": "Yonyou Network Technology",
+       "pct": -3.18,
+       "price": 8.22
       },
       {
        "symbol": "688561.SS",
        "name": "Qi An Xin Technology Group",
-       "pct": 27.66,
-       "price": 30.0
+       "pct": -3.13,
+       "price": 29.06
       },
       {
-       "symbol": "603486.SS",
-       "name": "Ecovacs Robotics",
-       "pct": 22.3,
-       "price": 59.13
+       "symbol": "688223.SS",
+       "name": "Jinko Solar",
+       "pct": -3.12,
+       "price": 3.72
+      }
+     ],
+     "count": 297
+    },
+    "w1": {
+     "label": "1 Woche",
+     "from": "2026-12-11",
+     "to": "2026-12-18",
+     "gainers": [
+      {
+       "symbol": "002475.SZ",
+       "name": "Luxshare Precision Industry",
+       "pct": 9.5,
+       "price": 49.0
       },
       {
-       "symbol": "002916.SZ",
-       "name": "Shennan Circuits",
-       "pct": 19.52,
-       "price": 218.6
+       "symbol": "002920.SZ",
+       "name": "Huizhou Desay SV Automotive",
+       "pct": 9.24,
+       "price": 79.41
+      },
+      {
+       "symbol": "603501.SS",
+       "name": "Will Semiconductor",
+       "pct": 8.85,
+       "price": 80.08
       },
       {
        "symbol": "300308.SZ",
        "name": "Zhongji Innolight",
-       "pct": 16.54,
-       "price": 457.99
+       "pct": 8.46,
+       "price": 452.0
       },
       {
-       "symbol": "688008.SS",
-       "name": "Montage Technology",
-       "pct": 14.82,
-       "price": 149.95
+       "symbol": "601799.SS",
+       "name": "Changzhou Xingyu Automotive Lighting Systems",
+       "pct": 8.45,
+       "price": 65.05
       },
       {
-       "symbol": "600183.SS",
-       "name": "Shengyi Technology",
-       "pct": 13.77,
-       "price": 66.68
+       "symbol": "300759.SZ",
+       "name": "Pharmaron Beijing",
+       "pct": 8.23,
+       "price": 47.49
+      },
+      {
+       "symbol": "300661.SZ",
+       "name": "SG Micro",
+       "pct": 8.09,
+       "price": 72.0
+      },
+      {
+       "symbol": "300450.SZ",
+       "name": "WUXI LEAD INTELLIGENT EQUIPMENT",
+       "pct": 7.27,
+       "price": 29.5
+      },
+      {
+       "symbol": "002371.SZ",
+       "name": "NAURA Technology Group",
+       "pct": 6.63,
+       "price": 556.58
+      },
+      {
+       "symbol": "688126.SS",
+       "name": "National Silicon Industry Group",
+       "pct": 5.67,
+       "price": 26.27
+      }
+     ],
+     "losers": [
+      {
+       "symbol": "600606.SS",
+       "name": "China Development Holdings",
+       "pct": -12.5,
+       "price": 0.98
+      },
+      {
+       "symbol": "300957.SZ",
+       "name": "Yunnan Botanee Bio-Technology Group",
+       "pct": -9.42,
+       "price": 26.63
+      },
+      {
+       "symbol": "002410.SZ",
+       "name": "Glodon Software",
+       "pct": -7.65,
+       "price": 7.61
+      },
+      {
+       "symbol": "605499.SS",
+       "name": "Eastroc Beverage (Group)",
+       "pct": -6.52,
+       "price": 117.64
+      },
+      {
+       "symbol": "000069.SZ",
+       "name": "Shenzhen Overseas Chinese Town Company",
+       "pct": -6.38,
+       "price": 1.32
+      },
+      {
+       "symbol": "600276.SS",
+       "name": "Jiangsu Hengrui Medicine",
+       "pct": -6.27,
+       "price": 45.6
+      },
+      {
+       "symbol": "688256.SS",
+       "name": "Cambricon Technologies",
+       "pct": -6.15,
+       "price": 940.0
+      },
+      {
+       "symbol": "601601.SS",
+       "name": "China Pacific Insurance",
+       "pct": -6.14,
+       "price": 31.03
+      },
+      {
+       "symbol": "600745.SS",
+       "name": "Wingtech",
+       "pct": -6.11,
+       "price": 9.52
+      },
+      {
+       "symbol": "300015.SZ",
+       "name": "Aier Eye Hospital",
+       "pct": -5.93,
+       "price": 8.73
+      }
+     ],
+     "count": 297
+    },
+    "m1": {
+     "label": "1 Monat",
+     "from": "2026-11-18",
+     "to": "2026-12-18",
+     "gainers": [
+      {
+       "symbol": "300454.SZ",
+       "name": "Sangfor Technologies",
+       "pct": 30.01,
+       "price": 142.87
+      },
+      {
+       "symbol": "601100.SS",
+       "name": "Jiangsu Hengli Hydraulic",
+       "pct": 28.62,
+       "price": 111.98
+      },
+      {
+       "symbol": "688126.SS",
+       "name": "National Silicon Industry Group",
+       "pct": 26.12,
+       "price": 26.27
+      },
+      {
+       "symbol": "688561.SS",
+       "name": "Qi An Xin Technology Group",
+       "pct": 25.86,
+       "price": 29.06
+      },
+      {
+       "symbol": "603486.SS",
+       "name": "Ecovacs Robotics",
+       "pct": 24.06,
+       "price": 58.0
+      },
+      {
+       "symbol": "300759.SZ",
+       "name": "Pharmaron Beijing",
+       "pct": 17.52,
+       "price": 47.49
+      },
+      {
+       "symbol": "600809.SS",
+       "name": "Shanxi Xinghuacun Fen Wine Factory",
+       "pct": 14.21,
+       "price": 149.0
+      },
+      {
+       "symbol": "300308.SZ",
+       "name": "Zhongji Innolight",
+       "pct": 14.06,
+       "price": 452.0
       },
       {
        "symbol": "688012.SS",
        "name": "Advanced Micro-Fabrication Equipment",
-       "pct": 13.63,
-       "price": 271.0
+       "pct": 12.63,
+       "price": 275.0
+      },
+      {
+       "symbol": "002304.SZ",
+       "name": "Jiangsu Yanghe Brewery Joint-Stock",
+       "pct": 12.0,
+       "price": 39.85
       }
      ],
      "losers": [
       {
        "symbol": "000877.SZ",
        "name": "Xinjiang Tianshan Cement",
-       "pct": -22.76,
-       "price": 2.24
-      },
-      {
-       "symbol": "300413.SZ",
-       "name": "Mango Excellent Media",
-       "pct": -18.62,
-       "price": 23.65
+       "pct": -22.11,
+       "price": 2.22
       },
       {
        "symbol": "605117.SS",
        "name": "Ningbo Deye Technology",
-       "pct": -15.22,
-       "price": 63.48
+       "pct": -20.01,
+       "price": 63.8
       },
       {
-       "symbol": "688599.SS",
-       "name": "Trina Solar",
-       "pct": -14.99,
-       "price": 8.05
-      },
-      {
-       "symbol": "002459.SZ",
-       "name": "JA Solar Technology",
-       "pct": -13.99,
-       "price": 5.04
+       "symbol": "300413.SZ",
+       "name": "Mango Excellent Media",
+       "pct": -17.73,
+       "price": 23.2
       },
       {
        "symbol": "300750.SZ",
        "name": "CATL",
-       "pct": -13.32,
-       "price": 206.73
+       "pct": -14.82,
+       "price": 205.3
+      },
+      {
+       "symbol": "603392.SS",
+       "name": "BEIJING WANTAI BIOLOGICAL PHARMACY ENTERPRISE",
+       "pct": -14.46,
+       "price": 19.29
+      },
+      {
+       "symbol": "688599.SS",
+       "name": "Trina Solar",
+       "pct": -14.33,
+       "price": 7.83
+      },
+      {
+       "symbol": "002459.SZ",
+       "name": "JA Solar Technology",
+       "pct": -14.19,
+       "price": 4.96
+      },
+      {
+       "symbol": "000069.SZ",
+       "name": "Shenzhen Overseas Chinese Town Company",
+       "pct": -13.73,
+       "price": 1.32
       },
       {
        "symbol": "300014.SZ",
        "name": "Eve Energy",
-       "pct": -12.66,
-       "price": 40.44
+       "pct": -13.48,
+       "price": 39.85
       },
       {
-       "symbol": "000768.SZ",
-       "name": "AVIC Aircraft",
-       "pct": -12.66,
-       "price": 19.24
-      },
-      {
-       "symbol": "300347.SZ",
-       "name": "Hangzhou Tigermed Consulting",
-       "pct": -12.66,
-       "price": 41.75
-      },
-      {
-       "symbol": "688036.SS",
-       "name": "Transsion",
-       "pct": -11.86,
-       "price": 58.56
+       "symbol": "600606.SS",
+       "name": "China Development Holdings",
+       "pct": -13.27,
+       "price": 0.98
       }
      ],
      "count": 297
     }
    },
    "diag": {
-    "now_local": "2026-12-17T19:14+08:00",
+    "now_local": "2026-12-18T18:47+08:00",
     "session_open": false,
     "filled": 0,
     "last_days": {
-     "2026-12-11": 297,
      "2026-12-14": 297,
      "2026-12-15": 297,
      "2026-12-16": 297,
-     "2026-12-17": 297
+     "2026-12-17": 297,
+     "2026-12-18": 297
     }
    },
    "label": "China",
