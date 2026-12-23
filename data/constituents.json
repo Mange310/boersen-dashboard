@@ -215,10 +215,6 @@
    "name": "Albemarle Corporation"
   },
   {
-   "symbol": "ARE",
-   "name": "Alexandria Real Estate Equities"
-  },
-  {
    "symbol": "ALGN",
    "name": "Align Technology"
   },
@@ -549,6 +545,10 @@
   {
    "symbol": "CHTR",
    "name": "Charter Communications"
+  },
+  {
+   "symbol": "LNG",
+   "name": "Cheniere Energy"
   },
   {
    "symbol": "CVX",
@@ -1443,10 +1443,6 @@
    "name": "Morgan Stanley"
   },
   {
-   "symbol": "MOS",
-   "name": "Mosaic Company (The)"
-  },
-  {
    "symbol": "MSI",
    "name": "Motorola Solutions"
   },
@@ -1737,6 +1733,10 @@
   {
    "symbol": "ROK",
    "name": "Rockwell Automation"
+  },
+  {
+   "symbol": "ROIV",
+   "name": "Roivant Sciences"
   },
   {
    "symbol": "ROL",
