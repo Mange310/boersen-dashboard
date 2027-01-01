@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31T13:41+01:00",
+ "generated": "2027-01-01T14:09+01:00",
  "markets": {
   "de": {
    "asof": "2026-12-30",
@@ -320,16 +320,16 @@
        "price": 29.37
       },
       {
+       "symbol": "SHL.DE",
+       "name": "Siemens Healthineers",
+       "pct": 7.8,
+       "price": 46.31
+      },
+      {
        "symbol": "AIR.DE",
        "name": "Airbus",
        "pct": 7.48,
        "price": 208.0
-      },
-      {
-       "symbol": "CBK.DE",
-       "name": "Commerzbank",
-       "pct": 7.35,
-       "price": 34.48
       }
      ],
      "losers": [
@@ -398,7 +398,7 @@
     }
    },
    "diag": {
-    "now_local": "2026-12-31T13:41+01:00",
+    "now_local": "2027-01-01T14:09+01:00",
     "session_open": true,
     "filled": 0,
     "last_days": {
@@ -414,266 +414,266 @@
    "currency": "EUR"
   },
   "us": {
-   "asof": "2026-12-30",
+   "asof": "2026-12-31",
    "members": 503,
    "priced": 503,
    "periods": {
     "d1": {
      "label": "Vortag",
-     "from": "2026-12-29",
-     "to": "2026-12-30",
+     "from": "2026-12-30",
+     "to": "2026-12-31",
      "gainers": [
       {
-       "symbol": "OKTA",
-       "name": "Okta, Inc.",
-       "pct": 4.76,
-       "price": 254.05
+       "symbol": "FCX",
+       "name": "Freeport-McMoRan",
+       "pct": 12.53,
+       "price": 56.3
       },
       {
-       "symbol": "GEN",
-       "name": "Gen Digital",
-       "pct": 4.59,
-       "price": 34.86
+       "symbol": "BG",
+       "name": "Bunge Global",
+       "pct": 3.73,
+       "price": 91.16
       },
       {
-       "symbol": "ABT",
-       "name": "Abbott Laboratories",
-       "pct": 4.17,
-       "price": 111.44
+       "symbol": "CHRW",
+       "name": "C.H. Robinson",
+       "pct": 3.31,
+       "price": 150.23
       },
       {
-       "symbol": "DDOG",
-       "name": "Datadog",
-       "pct": 3.79,
-       "price": 202.44
+       "symbol": "ALB",
+       "name": "Albemarle Corporation",
+       "pct": 1.96,
+       "price": 81.12
       },
       {
-       "symbol": "MRNA",
-       "name": "Moderna",
-       "pct": 3.54,
-       "price": 259.88
+       "symbol": "HAS",
+       "name": "Hasbro",
+       "pct": 1.62,
+       "price": 105.58
       },
       {
-       "symbol": "CRWD",
-       "name": "CrowdStrike",
-       "pct": 3.41,
-       "price": 272.1
+       "symbol": "ADM",
+       "name": "Archer Daniels Midland",
+       "pct": 1.34,
+       "price": 62.85
       },
       {
-       "symbol": "FTNT",
-       "name": "Fortinet",
-       "pct": 3.27,
-       "price": 214.82
+       "symbol": "CVX",
+       "name": "Chevron Corporation",
+       "pct": 1.29,
+       "price": 215.87
       },
       {
-       "symbol": "PANW",
-       "name": "Palo Alto Networks",
-       "pct": 3.0,
-       "price": 522.92
-      },
-      {
-       "symbol": "AKAM",
-       "name": "Akamai Technologies",
-       "pct": 2.72,
-       "price": 125.32
-      },
-      {
-       "symbol": "P",
-       "name": "Everpure",
-       "pct": 2.6,
-       "price": 139.17
-      }
-     ],
-     "losers": [
-      {
-       "symbol": "SKYD",
-       "name": "Skydance",
-       "pct": -6.34,
-       "price": 8.13
-      },
-      {
-       "symbol": "LEN",
-       "name": "Lennar",
-       "pct": -4.2,
-       "price": 60.63
-      },
-      {
-       "symbol": "RKT",
-       "name": "Rocket Companies",
-       "pct": -4.01,
-       "price": 14.61
-      },
-      {
-       "symbol": "FICO",
-       "name": "Fair Isaac",
-       "pct": -3.97,
-       "price": 604.73
-      },
-      {
-       "symbol": "FIS",
-       "name": "Fidelity National Information Services",
-       "pct": -3.97,
-       "price": 23.96
-      },
-      {
-       "symbol": "FISV",
-       "name": "Fiserv",
-       "pct": -3.62,
-       "price": 48.39
-      },
-      {
-       "symbol": "EBAY",
-       "name": "eBay Inc.",
-       "pct": -3.56,
-       "price": 95.34
+       "symbol": "BSX",
+       "name": "Boston Scientific",
+       "pct": 1.26,
+       "price": 45.9
       },
       {
        "symbol": "COIN",
        "name": "Coinbase",
-       "pct": -3.22,
-       "price": 93.3
+       "pct": 1.24,
+       "price": 94.46
       },
       {
-       "symbol": "VYLR",
-       "name": "Vylor",
-       "pct": -3.1,
-       "price": 65.01
+       "symbol": "ACN",
+       "name": "Accenture",
+       "pct": 1.21,
+       "price": 234.04
+      }
+     ],
+     "losers": [
+      {
+       "symbol": "NCLH",
+       "name": "Norwegian Cruise Line Holdings",
+       "pct": -5.06,
+       "price": 17.06
       },
       {
-       "symbol": "LYB",
-       "name": "LyondellBasell",
-       "pct": -3.02,
-       "price": 46.95
+       "symbol": "UAL",
+       "name": "United Airlines Holdings",
+       "pct": -4.21,
+       "price": 105.31
+      },
+      {
+       "symbol": "CARR",
+       "name": "Carrier Global",
+       "pct": -4.03,
+       "price": 47.41
+      },
+      {
+       "symbol": "CCL",
+       "name": "Carnival Corporation",
+       "pct": -4.0,
+       "price": 29.02
+      },
+      {
+       "symbol": "LUV",
+       "name": "Southwest Airlines",
+       "pct": -3.82,
+       "price": 42.09
+      },
+      {
+       "symbol": "LYV",
+       "name": "Live Nation Entertainment",
+       "pct": -3.34,
+       "price": 186.73
+      },
+      {
+       "symbol": "DAL",
+       "name": "Delta Air Lines",
+       "pct": -3.27,
+       "price": 81.71
+      },
+      {
+       "symbol": "IBKR",
+       "name": "Interactive Brokers",
+       "pct": -3.27,
+       "price": 77.57
+      },
+      {
+       "symbol": "RCL",
+       "name": "Royal Caribbean Group",
+       "pct": -3.2,
+       "price": 297.06
+      },
+      {
+       "symbol": "GE",
+       "name": "GE Aerospace",
+       "pct": -2.98,
+       "price": 340.96
       }
      ],
      "count": 503
     },
     "w1": {
      "label": "1 Woche",
-     "from": "2026-12-23",
-     "to": "2026-12-30",
+     "from": "2026-12-24",
+     "to": "2026-12-31",
      "gainers": [
+      {
+       "symbol": "FCX",
+       "name": "Freeport-McMoRan",
+       "pct": 10.0,
+       "price": 56.3
+      },
       {
        "symbol": "OKTA",
        "name": "Okta, Inc.",
-       "pct": 9.95,
-       "price": 254.05
-      },
-      {
-       "symbol": "GEN",
-       "name": "Gen Digital",
-       "pct": 8.16,
-       "price": 34.86
-      },
-      {
-       "symbol": "TPR",
-       "name": "Tapestry, Inc.",
-       "pct": 7.86,
-       "price": 132.41
+       "pct": 8.03,
+       "price": 248.97
       },
       {
        "symbol": "FTNT",
        "name": "Fortinet",
-       "pct": 7.73,
-       "price": 214.82
+       "pct": 5.7,
+       "price": 213.67
       },
       {
-       "symbol": "AKAM",
-       "name": "Akamai Technologies",
-       "pct": 6.67,
-       "price": 125.32
+       "symbol": "GEN",
+       "name": "Gen Digital",
+       "pct": 5.39,
+       "price": 34.59
       },
       {
-       "symbol": "GNRC",
-       "name": "Generac",
-       "pct": 6.06,
-       "price": 238.77
+       "symbol": "BG",
+       "name": "Bunge Global",
+       "pct": 3.82,
+       "price": 91.16
       },
       {
        "symbol": "CRWD",
        "name": "CrowdStrike",
-       "pct": 5.85,
-       "price": 272.1
+       "pct": 3.82,
+       "price": 269.57
       },
       {
-       "symbol": "PANW",
-       "name": "Palo Alto Networks",
-       "pct": 5.3,
-       "price": 522.92
+       "symbol": "ACN",
+       "name": "Accenture",
+       "pct": 3.67,
+       "price": 234.04
       },
       {
-       "symbol": "CSCO",
-       "name": "Cisco",
-       "pct": 4.8,
-       "price": 137.38
+       "symbol": "FFIV",
+       "name": "F5, Inc.",
+       "pct": 3.59,
+       "price": 466.28
       },
       {
-       "symbol": "ABT",
-       "name": "Abbott Laboratories",
-       "pct": 4.37,
-       "price": 111.44
+       "symbol": "VLO",
+       "name": "Valero Energy",
+       "pct": 3.56,
+       "price": 378.55
+      },
+      {
+       "symbol": "MPC",
+       "name": "Marathon Petroleum",
+       "pct": 3.55,
+       "price": 379.12
       }
      ],
      "losers": [
       {
        "symbol": "MU",
        "name": "Micron Technology",
-       "pct": -9.43,
-       "price": 698.22
-      },
-      {
-       "symbol": "HOOD",
-       "name": "Robinhood Markets",
-       "pct": -7.23,
-       "price": 70.28
+       "pct": -10.53,
+       "price": 680.03
       },
       {
        "symbol": "RDDT",
        "name": "Reddit",
-       "pct": -6.82,
-       "price": 107.59
+       "pct": -9.02,
+       "price": 104.87
       },
       {
-       "symbol": "COHR",
-       "name": "Coherent Corp.",
-       "pct": -6.58,
-       "price": 244.52
-      },
-      {
-       "symbol": "COIN",
-       "name": "Coinbase",
-       "pct": -5.02,
-       "price": 93.3
+       "symbol": "HOOD",
+       "name": "Robinhood Markets",
+       "pct": -8.72,
+       "price": 69.96
       },
       {
        "symbol": "RKT",
        "name": "Rocket Companies",
-       "pct": -4.88,
-       "price": 14.61
+       "pct": -8.06,
+       "price": 14.38
+      },
+      {
+       "symbol": "SKYD",
+       "name": "Skydance",
+       "pct": -7.91,
+       "price": 8.03
+      },
+      {
+       "symbol": "NCLH",
+       "name": "Norwegian Cruise Line Holdings",
+       "pct": -7.53,
+       "price": 17.06
+      },
+      {
+       "symbol": "ORCL",
+       "name": "Oracle Corporation",
+       "pct": -7.5,
+       "price": 111.04
       },
       {
        "symbol": "SMCI",
        "name": "Supermicro",
-       "pct": -4.85,
-       "price": 26.07
+       "pct": -7.33,
+       "price": 25.65
       },
       {
-       "symbol": "CIEN",
-       "name": "Ciena",
-       "pct": -4.84,
-       "price": 261.11
+       "symbol": "COIN",
+       "name": "Coinbase",
+       "pct": -7.14,
+       "price": 94.46
       },
       {
-       "symbol": "STZ",
-       "name": "Constellation Brands",
-       "pct": -4.82,
-       "price": 128.14
-      },
-      {
-       "symbol": "UBER",
-       "name": "Uber",
-       "pct": -4.82,
-       "price": 58.27
+       "symbol": "CARR",
+       "name": "Carrier Global",
+       "pct": -7.0,
+       "price": 47.41
       }
      ],
      "count": 503
@@ -681,144 +681,144 @@
     "m1": {
      "label": "1 Monat",
      "from": "2026-11-30",
-     "to": "2026-12-30",
+     "to": "2026-12-31",
      "gainers": [
       {
        "symbol": "FTNT",
        "name": "Fortinet",
-       "pct": 48.75,
-       "price": 214.82
+       "pct": 47.95,
+       "price": 213.67
       },
       {
        "symbol": "FFIV",
        "name": "F5, Inc.",
-       "pct": 41.74,
-       "price": 465.82
+       "pct": 41.88,
+       "price": 466.28
       },
       {
        "symbol": "CSCO",
        "name": "Cisco",
-       "pct": 40.0,
-       "price": 137.38
+       "pct": 36.87,
+       "price": 134.31
       },
       {
        "symbol": "AKAM",
        "name": "Akamai Technologies",
-       "pct": 33.18,
-       "price": 125.32
+       "pct": 30.31,
+       "price": 122.62
       },
       {
        "symbol": "P",
        "name": "Everpure",
-       "pct": 31.11,
-       "price": 139.17
+       "pct": 28.14,
+       "price": 136.02
       },
       {
        "symbol": "PANW",
        "name": "Palo Alto Networks",
-       "pct": 29.45,
-       "price": 522.92
+       "pct": 27.28,
+       "price": 514.17
       },
       {
        "symbol": "ANET",
        "name": "Arista Networks",
-       "pct": 28.06,
-       "price": 233.24
+       "pct": 25.2,
+       "price": 228.02
       },
       {
        "symbol": "PLTR",
        "name": "Palantir Technologies",
-       "pct": 26.44,
-       "price": 212.92
+       "pct": 25.03,
+       "price": 210.54
       },
       {
        "symbol": "SKYD",
        "name": "Skydance",
-       "pct": 25.02,
-       "price": 8.13
+       "pct": 23.49,
+       "price": 8.03
       },
       {
-       "symbol": "NTAP",
-       "name": "NetApp",
-       "pct": 21.78,
-       "price": 206.05
+       "symbol": "APP",
+       "name": "AppLovin",
+       "pct": 20.63,
+       "price": 493.24
       }
      ],
      "losers": [
       {
        "symbol": "LEN",
        "name": "Lennar",
-       "pct": -26.31,
-       "price": 60.63
+       "pct": -26.42,
+       "price": 60.54
       },
       {
        "symbol": "CRM",
        "name": "Salesforce",
-       "pct": -20.76,
-       "price": 152.95
+       "pct": -20.98,
+       "price": 152.53
       },
       {
        "symbol": "NVR",
        "name": "NVR, Inc.",
-       "pct": -19.71,
-       "price": 4703.87
-      },
-      {
-       "symbol": "LYB",
-       "name": "LyondellBasell",
-       "pct": -18.18,
-       "price": 46.95
+       "pct": -20.41,
+       "price": 4663.01
       },
       {
        "symbol": "FISV",
        "name": "Fiserv",
-       "pct": -17.41,
-       "price": 48.39
-      },
-      {
-       "symbol": "HRL",
-       "name": "Hormel Foods",
-       "pct": -16.7,
-       "price": 18.55
-      },
-      {
-       "symbol": "DHI",
-       "name": "D. R. Horton",
-       "pct": -16.23,
-       "price": 127.09
+       "pct": -18.09,
+       "price": 47.99
       },
       {
        "symbol": "WSM",
        "name": "Williams-Sonoma, Inc.",
-       "pct": -16.19,
-       "price": 173.22
+       "pct": -18.03,
+       "price": 169.42
+      },
+      {
+       "symbol": "DHI",
+       "name": "D. R. Horton",
+       "pct": -17.72,
+       "price": 124.84
+      },
+      {
+       "symbol": "LYB",
+       "name": "LyondellBasell",
+       "pct": -17.34,
+       "price": 47.43
       },
       {
        "symbol": "PHM",
        "name": "PulteGroup",
-       "pct": -15.03,
-       "price": 110.52
+       "pct": -16.61,
+       "price": 108.46
+      },
+      {
+       "symbol": "HRL",
+       "name": "Hormel Foods",
+       "pct": -16.3,
+       "price": 18.64
       },
       {
        "symbol": "FICO",
        "name": "Fair Isaac",
-       "pct": -14.49,
-       "price": 604.73
+       "pct": -15.25,
+       "price": 599.32
       }
      ],
      "count": 503
     }
    },
    "diag": {
-    "now_local": "2026-12-31T07:41-05:00",
+    "now_local": "2027-01-01T08:09-05:00",
     "session_open": true,
     "filled": 0,
     "last_days": {
-     "2026-12-23": 503,
      "2026-12-24": 503,
      "2026-12-28": 503,
      "2026-12-29": 503,
-     "2026-12-30": 503
+     "2026-12-30": 503,
+     "2026-12-31": 503
     }
    },
    "label": "USA",
@@ -1222,7 +1222,7 @@
     }
    },
    "diag": {
-    "now_local": "2026-12-31T20:42+08:00",
+    "now_local": "2027-01-01T21:09+08:00",
     "session_open": false,
     "filled": 0,
     "last_days": {
